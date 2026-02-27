@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import React, { useEffect } from "react";
 
 const COLORS = {
   income: "#00f5a0",
